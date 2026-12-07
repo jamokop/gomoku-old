@@ -77,3 +77,4 @@ node test/e2e-timeout.mjs http://127.0.0.1:8788
 ```
 
 `TIMER_MS` 只係測試用；正式部署唔好設定，預設就係節目嘅 90 秒。
+
