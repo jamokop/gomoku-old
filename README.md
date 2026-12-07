@@ -33,7 +33,7 @@ src/client/             React 前端：首頁、大螢幕、手機、覆盤
 
 ## 本機試玩
 
-*需要 Node.js 20 或以上。
+* 需要 Node.js 20 或以上。
 
 ```bash
 npm install
